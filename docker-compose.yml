@@ -261,7 +261,7 @@ services:
         condition: service_healthy
 
   mailpit:
-    image: axllent/mailpit:v1.21
+    image: axllent/mailpit:v1.34
     ports:
       - "8025:8025"
     environment:
