@@ -178,6 +178,16 @@ tasks:
         echo "[sync-agents] $(basename "$PWD"): no shared block, skipped"
       fi
 
+  sync-project-files:
+    desc: Write the org repo's project files (CODE_OF_CONDUCT, GOVERNANCE, MAINTAINERS, CONTRIBUTING block) into each repo that has the markers
+    spec: parallel
+    cmd: |
+      if grep -qxF '<!-- project-files:start -->' CONTRIBUTING.md 2>/dev/null; then
+        ../gtfs-zone-org-root/scripts/sync-project-files.sh "$PWD"
+      else
+        echo "[sync-project-files] $(basename "$PWD"): no project-files block, skipped"
+      fi
+
   pull:
     desc: Fetch, then fast-forward the current branch to its upstream
     spec: parallel

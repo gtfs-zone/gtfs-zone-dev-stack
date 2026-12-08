@@ -59,6 +59,7 @@ mani run branches                  # unmerged branches, merged ones not deleted
 mani run pull                      # fetch, fast-forward the current branch
 mani run check -t web              # pnpm check and/or scripts/check.sh
 mani run sync-agents               # rewrite the shared AGENTS.md block
+mani run sync-project-files        # rewrite the shared governance files
 mani list projects -t python       # which repos a tag covers
 ```
 
@@ -67,6 +68,9 @@ realtime stack), `wifi` (wifi.gtfs.zone), `data` (pipelines and the sites
 they build). `check` stops at the first failing repo. `sync-agents` calls
 `scripts/sync-agents.sh` in the org repo (`gtfs-zone-org-root`, cloned by
 `mani sync`) and skips repos whose `AGENTS.md` has no shared block.
+`sync-project-files` calls `scripts/sync-project-files.sh` there the same
+way: it copies CODE_OF_CONDUCT.md, GOVERNANCE.md and MAINTAINERS.md and
+rewrites the shared block of `CONTRIBUTING.md`, skipping repos without one.
 
 ## Port Map
 
