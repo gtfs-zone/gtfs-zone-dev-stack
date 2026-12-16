@@ -29,7 +29,7 @@ projects:
     tags: [web]
   editor:
     path: ../gtfs-zone-editor
-    url: git@github.com:gtfs-zone/gtfs-zone-editor.git
+    url: git@github.com:OpenRailAssociation/gtfs-zone-editor.git
     tags: [web]
   feed-catalog:
     path: ../gtfs-zone-feed-catalog
