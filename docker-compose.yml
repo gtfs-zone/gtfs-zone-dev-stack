@@ -39,7 +39,7 @@ services:
   # Published on 3900 so a host-side aws-cli or `pnpm dev` can reach the same
   # bucket the containers do.
   garage:
-    image: dxflrs/garage:v2.1.0
+    image: dxflrs/garage:v2.6.0
     ports:
       - "3900:3900"
       - "3903:3903"
