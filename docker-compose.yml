@@ -326,7 +326,7 @@ services:
       - ${RT_MANAGER_DIR:-../gtfs-zone-rt-manager}/nginx.conf:/etc/nginx/conf.d/default.conf:ro
 
   oauth2-proxy:
-    image: quay.io/oauth2-proxy/oauth2-proxy:v7.14.3
+    image: quay.io/oauth2-proxy/oauth2-proxy:v7.15.6
     ports:
       - "4180:4180"
     environment:
