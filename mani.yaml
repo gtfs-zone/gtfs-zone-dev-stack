@@ -23,10 +23,6 @@ projects:
     path: .
     url: git@github.com:gtfs-zone/gtfs-zone-dev-stack.git
     tags: [rt]
-  diff:
-    path: ../gtfs-zone-diff
-    url: git@github.com:gtfs-zone/gtfs-zone-diff.git
-    tags: [web]
   editor:
     path: ../gtfs-zone-editor
     url: git@github.com:gtfs-zone/gtfs-zone-editor.git
