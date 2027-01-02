@@ -319,7 +319,7 @@ services:
   # healthcheck either, matching `admin`: reset.sh runs `up --wait`, and a
   # healthcheck that never passes hangs it.
   rt-manager:
-    image: nginxinc/nginx-unprivileged:1.29-alpine
+    image: nginxinc/nginx-unprivileged:1.31-alpine
     restart: on-failure
     volumes:
       - ${RT_MANAGER_DIR:-../gtfs-zone-rt-manager}/dist:/usr/share/nginx/html:ro
